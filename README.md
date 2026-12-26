@@ -1,4 +1,12 @@
-# 口播录音转文字工具
+# Audio to Text Tool — 口播录音转文字工具
+
+Offline desktop tool that records microphone or system audio and transcribes it locally into WAV, TXT and SRT files. Built for spoken-video scripts; audio never leaves the machine. Uses sherpa-onnx Paraformer by default with faster-whisper as fallback.
+
+**Tech stack:** Python, sherpa-onnx, faster-whisper, tkinter
+
+**Quick start:** Windows, Python 3.10; place models under `models/`, double-click `启动工具.bat`.
+
+---
 
 > **一句话**：录口播（或电脑内部声音）→ 本地离线转文字稿 → 出 WAV / TXT / SRT。
 > 全程本地处理，音频不上传。**给公众号和视频号口播稿用的主力工具。**
@@ -69,3 +77,7 @@
 - **识别慢/不准** → 默认已是最快的 sherpa；仍不准就切 `faster-whisper` 对比；语言必须选中文
 - **录不到电脑声音** → 环回录制依赖当前播放设备；下拉框换设备，或点「刷新设备」
 - **换电脑** → `python -m pip install sounddevice numpy scipy faster-whisper pyaudiowpatch sherpa-onnx`，再把 `models\` 一起拷过去
+
+## License
+
+MIT — see [LICENSE](LICENSE).
